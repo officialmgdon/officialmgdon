@@ -19,6 +19,8 @@ Senior cyber security engineer based in Brisbane. I work on security operations,
 ## Projects
 
 - [kql-hunting-queries](https://github.com/officialmgdon/kql-hunting-queries): threat hunting queries for Defender XDR and Sentinel, mapped to MITRE ATT&CK
+- [sigma-detection-rules](https://github.com/officialmgdon/sigma-detection-rules): vendor-neutral detections for Windows, Linux, AWS, Okta and Google Workspace, with Splunk and Elastic versions
+- [incident-response-playbooks](https://github.com/officialmgdon/incident-response-playbooks): SOC playbooks aligned to NIST 800-61, with a severity matrix, escalation model and Australian reporting obligations
 - [Personal site](https://officialmgdon.github.io)
 
 ## About this profile
