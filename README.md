@@ -8,10 +8,12 @@ Senior cyber security engineer based in Brisbane. I work on security operations,
 - Incident response and security automation with Cortex XSOAR
 - Microsoft security: Defender, Entra ID, Intune, Purview and Exchange Online
 - Compliance: ISO 27001 and PCI DSS
-- Cloud security in Azure
+- Cloud security in Azure, AWS and Google cloud
 
 ## Certifications and study
 
+- CISSP
+- Comptia Security +
 - Microsoft SC-200: Security Operations Analyst
 - Microsoft SC-401: Information Security Administrator
 - Graduate Certificate in Cyber Security, The University of Adelaide
