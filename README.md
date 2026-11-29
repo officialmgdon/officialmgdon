@@ -16,9 +16,14 @@ Senior cyber security engineer based in Brisbane. I work on security operations,
 - Microsoft SC-401: Information Security Administrator
 - Graduate Certificate in Cyber Security, The University of Adelaide
 
+## Projects
+
+- [kql-hunting-queries](https://github.com/officialmgdon/kql-hunting-queries): threat hunting queries for Defender XDR and Sentinel, mapped to MITRE ATT&CK
+- [Personal site](https://officialmgdon.github.io)
+
 ## About this profile
 
-The older repos here are web development coursework from 2018 and are archived. New work will be detection queries and automation scripts, with all organisation data removed.
+The older repos here are web development coursework from 2018 and are archived. Current work is listed above, with all organisation data removed.
 
 ## Contact
 
