@@ -1,0 +1,25 @@
+# Hi, I'm Sheu (MG)
+
+Senior cyber security engineer based in Brisbane. I work on security operations, incident response and governance in Microsoft cloud environments.
+
+## What I work on
+
+- Security operations, including managing a managed SOC relationship
+- Incident response and security automation with Cortex XSOAR
+- Microsoft security: Defender, Entra ID, Intune, Purview and Exchange Online
+- Compliance: ISO 27001 and PCI DSS
+- Cloud security in Azure
+
+## Certifications and study
+
+- Microsoft SC-200: Security Operations Analyst
+- Microsoft SC-401: Information Security Administrator
+- Graduate Certificate in Cyber Security, The University of Adelaide
+
+## About this profile
+
+The older repos here are web development coursework from 2018 and are archived. New work will be detection queries and automation scripts, with all organisation data removed.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/sheu-shotunde)
